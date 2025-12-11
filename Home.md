@@ -42,17 +42,22 @@ With no need to modify existing canteen facilities and a total equipment cost of
 
 - Final assembled prototype
 
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 20px; width: 100%;">
-  <div style="flex: 1; text-align: center;">
-    <img src="media/image45.avif" alt="" style="height: 200px; width: auto; object-fit: contain;">
-  </div>
-  <div style="flex: 1; text-align: center;">
-    <img src="media/image47.avif" alt="" style="height: 200px; width: auto; object-fit: contain;">
-  </div>
-  <div style="flex: 1; text-align: center;">
-    <img src="media/image48.avif" alt="" style="height: 200px; width: auto; object-fit: contain;">
-  </div>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <img src="media/image45.avif" height="200">
+      <br>Component A Front View
+    </td>
+    <td align="center">
+      <img src="media/image47.avif" height="200">
+      <br>Component B Inside the Box
+    </td>
+    <td align="center">
+      <img src="media/image48.avif" height="200">
+      <br>Component E Front View
+    </td>
+  </tr>
+</table>
 
 - IoT platform: Thingsboard displaying dashboard
 
